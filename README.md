@@ -1,31 +1,34 @@
-# Hi there, I'm Sunil 👋
+# Sunil
 
-I am a **PhD Scholar and Teaching Assistant** specializing in **Fuzzy Differential Equations and Numerical Analysis**. My research focuses on developing rigorous mathematical models and numerical solvers to capture ambiguity and uncertainty in real-world dynamical systems.
+**PhD Scholar and Teaching Assistant, Thapar Institute of Engineering and Technology**
 
----
+I am a doctoral researcher in applied mathematics. My work centres on **fuzzy differential equations and numerical analysis**: developing models and solution methods for dynamical systems whose data and parameters are imprecise. In many real problems, measurements carry error and expert knowledge comes as ranges rather than exact values. My aim is to treat that uncertainty rigorously, so it is reflected in the results rather than lost along the way.
 
-### 🔬 Research Interests
-* **Fuzzy Initial & Boundary Value Problems:** Investigating structural behavior, differentiability concepts (such as gH-differentiability), and solution geometry under epistemic uncertainty.
-* **Numerical Methods:** Building and implementing robust algorithms (like Runge-Kutta methods and Crank-Nicolson schemes) adapted for interval-valued and fuzzy differential equations.
-* **Fuzzy Dynamical Systems:** Applying mathematical frameworks to evaluate uncertainty, including fuzzy matrix games and computational optimization models.
+## Research Interests
 
----
+- **Fuzzy initial and boundary value problems:** the existence and behaviour of solutions under generalized Hukuhara (gH) differentiability, and the structure of fuzzy solution sets.
+- **Numerical methods for uncertain systems:** adapting Runge–Kutta and Crank–Nicolson schemes to interval-valued and fuzzy differential equations, with attention to stability and accuracy.
+- **Decision-making under uncertainty:** fuzzy matrix games and optimization models.
 
-### 💻 Technical Toolkits & Frameworks
-* **Computational Math:** MATLAB (Algorithm prototyping, numerical solver design, matrix computations)
-* **Scientific Typesetting:** LaTeX, Overleaf (Academic reports, mathematical formulation sheets)
-* **Mathematical Theory:** Differential Equations, Linear Algebra, Optimization Techniques
+## Technical Skills
 
----
+- **MATLAB:** algorithm development, numerical solver design and matrix computation
+- **LaTeX and Overleaf:** research papers, technical reports and course material
+- **Mathematical foundations:** differential equations, linear algebra, numerical analysis and optimization
 
-### 🏫 Teaching & Academic Engagement
-Beyond my core research, I enjoy translating complex mathematical principles into intuitive concepts for students. At Thapar University, I have experience conducting undergraduate labs and tutorials in:
-* **Differential Equations & Linear Algebra**
-* **Numerical Analysis & Scientific Computing**
-* **Computational Optimization Labs (using MATLAB)**
+## Teaching
 
----
+At Thapar Institute of Engineering and Technology, I conduct undergraduate tutorials and laboratory sessions in:
 
-### 🤝 Connect with Me
-* 💼 [LinkedIn](https://www.linkedin.com/in/sukumar-2003-/)
-* 📧 [Institutional Email](suneel.kumar_ta@thapar.edu)
+- Differential Equations and Linear Algebra
+- Numerical Linear Algebra (MATLAB laboratory)
+- Optimization Techniques (MATLAB laboratory)
+
+In my teaching, I try to connect theory with computation, so that students can see how mathematical results are applied in practice.
+
+## Contact
+
+I am open to research collaboration and academic discussion in these areas.
+
+- **Email:** [suneel.kumar_ta@thapar.edu](mailto:suneel.kumar_ta@thapar.edu)
+- **LinkedIn:** [linkedin.com/in/sukumar-2003-](https://www.linkedin.com/in/sukumar-2003-/)
