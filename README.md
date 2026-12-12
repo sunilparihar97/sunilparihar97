@@ -1,4 +1,4 @@
-# Sunil
+# Suneel Kumar
 
 **PhD Scholar and Teaching Assistant, Thapar Institute of Engineering and Technology**
 
