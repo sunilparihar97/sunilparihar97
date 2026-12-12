@@ -16,6 +16,10 @@ I am a doctoral researcher in applied mathematics. My work centres on **fuzzy di
 - **LaTeX and Overleaf:** research papers, technical reports and course material
 - **Mathematical foundations:** differential equations, linear algebra, numerical analysis and optimization
 
+## Projects
+
+- **[Numerical Methods in MATLAB](https://github.com/sunilparihar97/numerical-methods-matlab):** documented MATLAB implementations of classical numerical methods, starting with Gaussian elimination with partial pivoting.
+
 ## Teaching
 
 At Thapar Institute of Engineering and Technology, I conduct undergraduate tutorials and laboratory sessions in:
